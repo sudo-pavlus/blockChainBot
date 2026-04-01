@@ -1,0 +1,54 @@
+"""
+API Keys Configuration
+
+WARNING: This file should NEVER be committed to version control.
+Copy this template to api_keys.py and fill in your actual keys.
+
+This file is included in .gitignore for safety.
+"""
+
+# ===== Exchange API Keys =====
+
+# Binance
+# Get from: https://www.binance.com/en/my/settings/api-management
+BINANCE_API_KEY = ""
+BINANCE_SECRET = ""
+
+# Coinbase
+# Get from: https://www.coinbase.com/settings/api
+COINBASE_API_KEY = ""
+COINBASE_SECRET = ""
+
+# Kraken
+# Get from: https://www.kraken.com/u/security/api
+KRAKEN_API_KEY = ""
+KRAKEN_SECRET = ""
+
+
+# ===== AI Service =====
+
+# Anthropic Claude
+# Get from: https://console.anthropic.com/
+ANTHROPIC_API_KEY = ""
+
+
+# ===== Telegram =====
+
+# Create bot via @BotFather on Telegram
+TELEGRAM_BOT_TOKEN = ""
+
+# Get chat ID by messaging your bot and checking:
+# https://api.telegram.org/bot<YOUR_TOKEN>/getUpdates
+TELEGRAM_CHAT_ID = ""
+
+
+# ===== Reddit =====
+
+# Get from: https://www.reddit.com/prefs/apps
+REDDIT_CLIENT_ID = ""
+REDDIT_CLIENT_SECRET = ""
+REDDIT_USER_AGENT = "CryptoBot/1.0 by YourUsername"
+
+
+# Note: For production use, prefer environment variables over this file.
+# This file exists as a fallback and for development convenience.

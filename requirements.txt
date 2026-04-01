@@ -1,0 +1,46 @@
+# Crypto Trading Bot Dependencies
+
+# Exchange connectivity
+ccxt>=4.2.0
+
+# Data processing
+numpy>=1.26.0
+pandas>=2.2.0
+
+# Database
+psycopg2-binary>=2.9.0
+
+# Reddit integration
+praw>=7.7.0
+
+# RSS feed parsing
+feedparser>=6.0.0
+
+# Telegram notifications
+python-telegram-bot>=21.0
+
+# AI Analysis
+anthropic>=0.25.0
+
+# Scheduling
+apscheduler>=3.10.0
+
+# HTTP requests
+requests>=2.31.0
+aiohttp>=3.9.0
+
+# Environment variables
+python-dotenv>=1.0.0
+
+# Async support
+asyncio-throttle>=1.0.0
+
+# Browser automation & Twitter/X scraping
+playwright>=1.42.0
+redis>=5.0.0
+
+# Testing
+pytest>=8.0.0
+pytest-asyncio>=0.23.0
+
+httpx>=0.25.0

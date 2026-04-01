@@ -1,0 +1,12 @@
+{
+  "BTC": {
+    "signal": "BUY",
+    "reasoning": "RSI oversold, MACD bullish crossover",
+    "timestamp": "2026-04-01 14:11:02"
+  },
+  "ETH": {
+    "signal": "HOLD",
+    "reasoning": "Consolidating above 200-day MA",
+    "timestamp": "2026-04-01 14:11:02"
+  }
+}

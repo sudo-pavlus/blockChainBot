@@ -1,0 +1,11 @@
+# Sample residential proxy configuration file
+# One proxy per line in format: http://user:pass@host:port or socks5://user:pass@host:port
+# 
+# Example proxies (replace with your actual residential proxy credentials):
+# http://user1:pass1@proxy1.example.com:8080
+# http://user2:pass2@proxy2.example.com:8080
+# socks5://user3:pass3@proxy3.example.com:1080
+# 
+# You can also set proxies via environment variable:
+# export PROXY_LIST="http://user:pass@host1:8080,http://user:pass@host2:8080"
+#

@@ -1,0 +1,164 @@
+# ===== CRITICAL: Credentials & Secrets =====
+# NEVER commit these files - they contain API keys and credentials
+.env
+.env.local
+.env.production
+config/api_keys.py
+config/credentials.json
+secrets/
+*.key
+*.pem
+*.pfx
+*.p12
+
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.pyc
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# ===== Virtual Environments =====
+venv/
+ENV/
+env/
+.venv/
+env.bak/
+venv.bak/
+
+# ===== IDEs & Editors =====
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.project
+.pydevproject
+.settings/
+*.sublime-project
+*.sublime-workspace
+
+# ===== State Files =====
+# Keep structure, ignore dynamic state
+state/*.json
+!state/.gitkeep
+!state/README.md
+
+# ===== Databases =====
+# Never commit database files
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+data/*.db
+data/*.sqlite
+data/*.sqlite3
+
+# ===== Logs =====
+# Never commit log files
+logs/
+*.log
+*.log.*
+*.log.gz
+
+# ===== Testing =====
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+.hypothesis/
+*.cover
+*.py,cover
+.cache
+nosetests.xml
+coverage.xml
+*.coveragerc
+
+# ===== Jupyter Notebooks =====
+.ipynb_checkpoints/
+*.ipynb
+
+# ===== Data Files =====
+# Ignore downloaded/cached data
+data/cache/
+data/downloads/
+data/temp/
+*.csv.gz
+*.parquet
+
+# ===== System Files =====
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# ===== Temporary Files =====
+tmp/
+temp/
+*.tmp
+*.bak
+*.swp
+*.swo
+
+# ===== Package Manager =====
+.npm/
+node_modules/
+package-lock.json
+
+# ===== Documentation Build =====
+docs/_build/
+site/
+
+# ===== Playwright (Twitter Scraper) =====
+.playwright/
+playwright/.auth/
+
+# ===== Redis =====
+dump.rdb
+
+# ===== PostgreSQL =====
+*.sql.backup
+
+# ===== macOS =====
+.AppleDouble
+.LSOverride
+
+# ===== Windows =====
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# ===== Linux =====
+.directory
+.Trash-*
+
+# ===== Backups =====
+*.backup
+*.bak
+*~
